@@ -1,5 +1,5 @@
 # NOTE: If testing this file directly, have "from base" but use "from metrics.base" normally
-from metrics.base import MetricBase
+from src.metrics.base import MetricBase
 from huggingface_hub import HfApi
 from typing import Dict, Tuple
 import time
@@ -9,7 +9,7 @@ import sys
 import os
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 import logging
-from log import setup_logging
+from ..log import setup_logging
 
 # THIS METRIC HAS BEEN COMPLETED
 # if needed, can implement huggingface api token with: HF_API_TOKEN
